@@ -19,12 +19,8 @@
 
 ## 👥 Команда проекта
 
-| Роль | Участники | Контакты |
-|------|-----------|----------|
-| **Project Manager** | Иванова Анна | [anna@onlearn.ru](mailto:anna@onlearn.ru) |
-| **Lead Developer** | Петров Алексей | [alexey@onlearn.ru](mailto:alexey@onlearn.ru) |
-| **UX/UI Designer** | Сидорова Мария | [maria@onlearn.ru](mailto:maria@onlearn.ru) |
-| **Content Manager** | Кузнецов Иван | [ivan@onlearn.ru](mailto:ivan@onlearn.ru) |
+Доброцкая Мария
+Уласень Ульяна
 
 ---
 
