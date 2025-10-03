@@ -42,20 +42,24 @@
 ## 📁 Документация
 
 ### Техническая документация:
-- [Техническое задание](/docs/Vision%26BP.md)
-- [Архитектура системы](https://github.com/fpmi-hci-2025/project11a-smart-women/blob/main/docs/Vision%26BP.md)
-- [API документация](/docs/api.md)
+- [Техническое задание](https://github.com/fpmi-hci-2025/project11a-smart-women/blob/main/docs/Vision%26BP.md)
+- [Архитектура системы](https://github.com/fpmi-hci-2025/project11a-smart-women/blob/main/docs/Описание%20информационной%20архитектуры.md)
+- [Карта сайта](https://github.com/fpmi-hci-2025/project11a-smart-women/blob/main/docs/Карта%20сайта.drawio.png)
+- [Профили задач](https://github.com/fpmi-hci-2025/project11a-smart-women/blob/main/docs/Task%20profile.md)
+- [Матрица ролей](https://github.com/fpmi-hci-2025/project11a-smart-women/blob/main/docs/Role%20matrix.md)
+- [Объектная модель](https://github.com/fpmi-hci-2025/project11a-smart-women/blob/main/docs/Object%20model.md)
 
 ### Пользовательская документация:
-- [Руководство пользователя](/docs/user-guide.md)
-- [Часто задаваемые вопросы](/docs/faq.md)
-- [Политика конфиденциальности](/docs/privacy-policy.md)
+- Руководство пользователя
+- Часто задаваемые вопросы
+- Политика конфиденциальности
 
 ### Дизайн-документация:
-- [User Personas](/docs/user-personas.md)
-- [User Stories](/docs/user-stories.md)
-- [Wireframes](/docs/wireframes.md)
-- [Design System](/docs/design-system.md)
+- [User Profile](https://github.com/fpmi-hci-2025/project11a-smart-women/blob/main/docs/User%20profile.md)
+- [User Case](https://github.com/fpmi-hci-2025/project11a-smart-women/blob/main/docs/User%20Case%20Anna.md)
+- [Characters](https://github.com/fpmi-hci-2025/project11a-smart-women/blob/main/docs/Characters.md)
+- [Main Menu](https://github.com/fpmi-hci-2025/project11a-smart-women/blob/main/docs/Main%20menu.md)
+- [Design System](https://github.com/fpmi-hci-2025/project11a-smart-women/tree/main/docs/Design)
 
 ---
 
@@ -93,9 +97,9 @@
 - **NPS Score:** +30
 
 ### Мониторинг:
-- [Grafana Dashboard](http://monitoring.onlearn.ru)
-- [Sentry Error Tracking](http://sentry.onlearn.ru)
-- [Google Analytics](http://analytics.onlearn.ru)
+- Grafana Dashboard
+- Sentry Error Tracking
+- Google Analytics
 
 ---
 
@@ -110,7 +114,7 @@
 5. Откройте Pull Request
 
 ### Требования к коду:
-- Следуйте [Code Style Guide](/docs/code-style.md)
+- Следуйте Code Style Standarts
 - Пишите тесты для нового функционала
 - Обновляйте документацию
 - Проходите code review
